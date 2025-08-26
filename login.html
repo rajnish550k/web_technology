@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login Page</title>
+    <link rel="icon" href="./6733722-middle.png">
+    <style>
+        h1{
+            text-align: center;
+        }
+        form{
+            text-align: start;
+            margin-left: 145px;
+
+        }
+        input{
+            margin: 8px;
+            /* width: 150px; */
+            padding: 6px;
+            border-radius: 5px;
+            border: none;
+            box-shadow:5px 5px 5px black  
+        }
+        input:hover{
+            background-color: #6246b5;
+        }
+        .i1,.l1{
+            padding-right: 49px;
+            width: 150px;
+            
+        }
+       
+        .i2,.l2{
+            
+            padding-right: 24px;
+            width: 177px;
+        }
+        .i3,.l3{
+            
+            padding-right: 10px;
+            width: 190px;
+        }
+        .i4,.l4{
+            
+            padding-right: 23px;
+            width: 179px;
+        }
+        .i5,.l5{
+            width: 198px;
+        }
+        .i6,.l6{
+            
+            padding-right: 36px;
+            width: 168px;
+        } 
+        .i7{
+            border: none;
+            border-radius: 5px;
+            padding: 8px;
+            margin: 8px;
+            width: 195px;
+            box-shadow:5px 5px 5px black
+            
+        }
+        .i7:hover{
+            background-color: #ae9696;
+        }
+        .l7{
+            padding-right: 55px;
+            
+        }
+        div{
+        width: 600px;
+        margin-left: 510px;
+        border: 2px solid black;
+        background-color: #251caba1;
+        margin-top: 125px;
+        box-shadow:5px 5px 5px black;
+        border-radius: 20px 20px 20px 20px;
+       
+        
+        
+        }
+        button{
+            margin-left: 150px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            margin-bottom: 36px;
+            border-radius: 5px;
+            background-color: red;
+            box-shadow:5px 5px 5px rgb(190, 18, 18);
+            width: 100px;
+        
+        }
+        button:hover{
+            background-color: #ae9696;
+            
+        }
+        body{
+            background-color:#aea9a9;
+        }
+        a{
+            text-decoration: none;
+        }
+    </style>
+
+</head>
+<body>
+    <div>
+        <h1>Student Login</h1>
+        <form>
+        <label class="l1">Student id:</label>
+        <input class="i1" type="number"><br>
+        <label class="l2">Student Name:</label>
+        <input class="i2 type="text><br>
+        <label class="l3">Student Number:</label>
+        <input class="i3" type="number"><br> 
+        <label class="l4">Student-Email:</label>
+        <input class="i4" type="email"> <br>
+        <label class="l5">Student-Password:</label>
+        <input class="i5" type="password"> <br>
+        <label class="l6">Student Dob:</label>
+        <input class="i6" type="date"><br>
+        <label class="l7">Feedback:</label>
+        <textarea id="l7" name="feedback" class="i7"></textarea><br><br>
+
+        <button onclick="Click()" > <a href="https://www.alliance.edu.in/">Submit</a></button>
+        </form>
+        
+        
+        
+    </div>
+    <script>
+        function Click(){
+            alert ("Login Sucessfully")
+        }
+    </script>
+    
+</body>
+</html>
